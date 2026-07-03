@@ -11,7 +11,7 @@ ref: cv
 
 {% include base_path %}
 
-<a href="/files/CV_Mathieu_Bazinet_fr.pdf">Download my CV in PDF (only in french for now).</a>
+<a href="/files/CV_Mathieu_Bazinet_eng.pdf">Download my CV in PDF.</a>
 
 <section>
   <h2>Education</h2>
