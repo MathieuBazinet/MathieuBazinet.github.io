@@ -1,4 +1,4 @@
-@article{T2026119562,
+@article{CorpusID:288827000,
 title = {Effects of pulsed electric field parameters on anionic peptide migration during Electromembrane separation of a whey protein hydrolysate: A machine learning comprehensive study},
 journal = {Food Research International},
 pages = {119562},
@@ -91,9 +91,10 @@ author = {Aurore Cournoyer and Mathieu Bazinet and Jean-Pierre Clément and Pier
   year={2025}
 }
 
-@article{CorpusID:286082503,
-  title={Bound to Disagree: Generalization Bounds via Certifiable Surrogates},
-  author={Bazinet, Mathieu and Zantedeschi, Valentina and Germain, Pascal},
-  journal={arXiv preprint arXiv:2602.23128},
-  year={2026}
+@inproceedings{CorpusID:286082503,
+title={Bound to Disagree : Generalization Bounds via Certifiable Surrogates},
+author={Mathieu Bazinet and Valentina Zantedeschi and Pascal Germain},
+booktitle={Forty-Second Annual Conference on Uncertainty in Artificial Intelligence},
+year={2026},
+url={https://openreview.net/forum?id=CZeG5HW1Y5}
 }
