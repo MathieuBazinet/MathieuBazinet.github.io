@@ -12,8 +12,9 @@ ref: experience
 <section>
   <h2>Reviewer</h2>
   <ul>
+    <li>Reviewer pour la conférence ICLR 2027
     <li>Reviewer pour la conférence UAI 2026 (reconnu comme Top Reviewer)</li>
-    <li>Reviewer pour la conférence AISTATS 2026</li>
+    <li>Reviewer pour la conférence AISTATS 2026, 2027</li>
     <li>Reviewer pour le journal Food Research International</li>
     <li>Reviewer pour la conférence NeurIPS 2025</li>
     <li>Reviewer pour le workshop des méthodes et opportunités à petite échelle (MOSS) à ICML 2025</li>
@@ -68,6 +69,8 @@ ref: experience
       <strong>Introduction à la programmation (IFT‑1004)</strong>
       <ul>
         <li>Hiver 2024 (sous la supervision d'Honoré Hounwanou)</li>
+        <li>Hiver 2023 (sous la supervision de Pascal Germain)</li>
+        <li>Automne 2022 (sous la supervision de Pascal Germain)</li>
         <li>Animer les laboratoires, répondre aux questions des étudiants</li>
       </ul>
     </li>
@@ -85,6 +88,7 @@ ref: experience
         <li>Automne 2021 (sous la supervision de Thierry Duchesne)</li>
         <li>Été 2022 (sous la supervision de Thierry Duchesne)</li>
         <li>Hiver 2026</li>
+        <li>Automne 2026</li>
       </ul>
     </li>
     <li>

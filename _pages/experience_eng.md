@@ -12,8 +12,9 @@ ref: experience
 <section>
   <h2>Reviewer</h2>
   <ul>
+    <li>Reviewer for the ICLR 2027 conference</li>
     <li>Reviewer for the UAI 2026 conference (recognized as Top reviewer)</li>
-    <li>Reviewer for the AISTATS 2026 conference</li>
+    <li>Reviewer for the AISTATS conference (2026, 2027)</li>
     <li>Reviewer for the Food Research International journal</li>
     <li>Reviewer for the NeurIPS 2025 conference</li>
     <li>Reviewer for the Methods and Opportunities at Small Scale (MOSS) workshop at ICML 2025</li>
@@ -67,6 +68,8 @@ ref: experience
       <strong>Introduction to Programming (IFT‑1004)</strong>
       <ul>
         <li>Winter 2024 (under the supervision of Honoré Hounwanou)</li>
+        <li>Winter 2023 (under the supervision of Pascal Germain)</li>
+        <li>Fall 2022 (under the supervision of Pascal Germain)</li>
         <li>Teach labs, answer students’ questions</li>
       </ul>
     </li>
@@ -84,6 +87,7 @@ ref: experience
         <li>Fall 2021 (under the supervision of Thierry Duchesne)</li>
         <li>Summer 2022 (under the supervision of Thierry Duchesne)</li>
         <li>Winter 2026</li>
+        <li>Fall 2026</li>
       </ul>
     </li>
     <li>
